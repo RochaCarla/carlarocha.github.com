@@ -6,113 +6,7 @@ author_profile: false
 ---
 
 <style>
-/* Fixed navigation bar */
-.masthead {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  background: #ffffff !important;
-}
-body {
-  padding-top: 70px;
-}
-
-/* Hamburger menu color - match titles */
-.greedy-nav__toggle .navicon,
-.greedy-nav__toggle .navicon::before,
-.greedy-nav__toggle .navicon::after {
-  background: #000000 !important;
-}
-.greedy-nav__toggle:hover .navicon,
-.greedy-nav__toggle:hover .navicon::before,
-.greedy-nav__toggle:hover .navicon::after {
-  background: #0066cc !important;
-}
-.search__toggle { color: #000000 !important; }
-.search__toggle:hover { color: #0066cc !important; }
-.search__toggle svg { fill: #000000 !important; }
-.search__toggle:hover svg { fill: #0066cc !important; }
-
-/* Design System - Azul */
-:root {
-  --primary: #0066cc;
-  --primary-dark: #004499;
-  --primary-light: #0088ee;
-  --background: #FFFFFF;
-  --foreground: #000000;
-  --text-secondary: #666666;
-  --border: #e0e0e0;
-  --card-bg: #f5f5f5;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-}
-
-.misc-wrapper {
-  font-family: var(--font-body);
-  background: var(--background);
-  color: var(--foreground);
-  line-height: 1.6;
-  margin: -2rem;
-}
-
-.misc-wrapper h1, .misc-wrapper h2, .misc-wrapper h3 {
-  font-family: var(--font-body);
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--foreground);
-}
-
-.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-.max-w-6xl { max-width: 72rem; margin: 0 auto; }
-
-/* Hero Section */
-.hero-misc {
-  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-  padding: 4rem 0;
-  text-align: center;
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-misc h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: var(--foreground);
-}
-
-.hero-misc p {
-  font-size: 1.125rem;
-  color: var(--text-secondary);
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-/* Section Styles */
-.section { padding: 4rem 0; }
-
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.section-line { height: 3px; width: 3rem; background: var(--primary); border-radius: 2px; }
-
-.section-label {
-  color: var(--primary);
-  font-size: 0.875rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-weight: 600;
-}
-
-.section-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 2rem;
-  color: var(--foreground);
-}
+/* Estilos específicos desta página — design system global em /assets/css/design-system.css */
 
 /* Highlight Cards */
 .highlight-grid {
@@ -133,7 +27,7 @@ body {
 
 .highlight-card:hover {
   border-color: var(--primary);
-  box-shadow: 0 8px 30px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 77, 45, 0.1);
 }
 
 .highlight-card .icon {
@@ -206,7 +100,7 @@ body {
 
 .project-card:hover {
   border-color: var(--primary);
-  box-shadow: 0 4px 20px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 77, 45, 0.1);
 }
 
 .project-card h3 {
@@ -232,7 +126,7 @@ body {
 
 /* Translation Highlight */
 .translation-highlight {
-  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  background: var(--gradient-surface);
   border: none;
   border-radius: 1rem;
   padding: 2rem;
@@ -266,17 +160,15 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
-  .hero-misc h1 { font-size: 2rem; }
   .highlight-grid { grid-template-columns: 1fr; }
   .participation-grid { grid-template-columns: 1fr; }
   .project-grid { grid-template-columns: 1fr; }
-  .section { padding: 3rem 0; }
 }
 </style>
 
-<div class="misc-wrapper">
+<div class="page-wrapper">
 
-<section class="hero-misc">
+<section class="page-hero">
   <div class="container">
     <h1>Participação & Contribuições</h1>
     <p>Engajamento em comunidades, eventos e projetos de impacto</p>
@@ -302,7 +194,7 @@ body {
   </div></div>
 </section>
 
-<section class="section" style="background: #f8f9fa;">
+<section class="section" style="background: var(--surface-low);">
   <div class="container"><div class="max-w-6xl">
     <div class="section-header"><div class="section-line"></div><span class="section-label">Participações</span></div>
     <h2 class="section-title">Principais Participações</h2>
@@ -364,7 +256,7 @@ body {
   </div></div>
 </section>
 
-<section class="section" style="background: #f8f9fa;">
+<section class="section" style="background: var(--surface-low);">
   <div class="container"><div class="max-w-6xl">
     <div class="section-header"><div class="section-line"></div><span class="section-label">Open Source</span></div>
     <h2 class="section-title">Software Livre</h2>

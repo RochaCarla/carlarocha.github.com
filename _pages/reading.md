@@ -6,112 +6,10 @@ author_profile: false
 ---
 
 <style>
-/* Fixed navigation bar */
-.masthead {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  background: #ffffff !important;
-}
-body {
-  padding-top: 70px;
-}
+/* Estilos específicos desta página — design system global em /assets/css/design-system.css */
 
-/* Hamburger menu color - match titles */
-.greedy-nav__toggle .navicon,
-.greedy-nav__toggle .navicon::before,
-.greedy-nav__toggle .navicon::after {
-  background: #000000 !important;
-}
-.greedy-nav__toggle:hover .navicon,
-.greedy-nav__toggle:hover .navicon::before,
-.greedy-nav__toggle:hover .navicon::after {
-  background: #0066cc !important;
-}
-.search__toggle { color: #000000 !important; }
-.search__toggle:hover { color: #0066cc !important; }
-.search__toggle svg { fill: #000000 !important; }
-.search__toggle:hover svg { fill: #0066cc !important; }
-
-/* Design System - Azul */
-:root {
-  --primary: #0066cc;
-  --primary-dark: #004499;
-  --primary-light: #0088ee;
-  --background: #FFFFFF;
-  --foreground: #000000;
-  --text-secondary: #666666;
-  --border: #e0e0e0;
-  --card-bg: #f5f5f5;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-}
-
-.reading-wrapper {
-  font-family: var(--font-body);
-  background: var(--background);
-  color: var(--foreground);
-  line-height: 1.6;
-  margin: -2rem;
-}
-
-.reading-wrapper h1, .reading-wrapper h2, .reading-wrapper h3 {
-  font-family: var(--font-body);
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--foreground);
-}
-
-.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-.max-w-6xl { max-width: 72rem; margin: 0 auto; }
-
-/* Hero Section */
-.hero-reading {
-  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-  padding: 4rem 0;
-  text-align: center;
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-reading h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: var(--foreground);
-}
-
-.hero-reading p {
-  font-size: 1.125rem;
-  color: var(--text-secondary);
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-/* Section Styles */
-.section { padding: 4rem 0; }
-
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.section-line { height: 3px; width: 3rem; background: var(--primary); border-radius: 2px; }
-
-.section-label {
-  color: var(--primary);
-  font-size: 0.875rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-weight: 600;
-}
-
+/* Título de seção com ícone */
 .section-title {
-  font-size: 1.75rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
-  color: var(--foreground);
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -137,7 +35,7 @@ body {
 }
 
 .reading-card:hover {
-  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 77, 45, 0.1);
 }
 
 .reading-card a {
@@ -166,13 +64,7 @@ body {
 
 /* Responsive - Mobile First */
 @media (max-width: 480px) {
-  .reading-wrapper { margin: -1rem; }
-  .container { padding: 0 1rem; }
-  .hero-reading { padding: 2rem 0; }
-  .hero-reading h1 { font-size: 1.5rem; }
-  .hero-reading p { font-size: 1rem; }
-  .section { padding: 2rem 0; }
-  .section-title { font-size: 1.25rem; gap: 0.5rem; }
+  .section-title { gap: 0.5rem; }
   .section-title .icon { font-size: 1.25rem; }
   .reading-grid { grid-template-columns: 1fr; gap: 0.75rem; }
   .reading-card { padding: 1rem; }
@@ -182,22 +74,13 @@ body {
 }
 
 @media (min-width: 481px) and (max-width: 768px) {
-  .reading-wrapper { margin: -1.5rem; }
-  .hero-reading h1 { font-size: 1.75rem; }
-  .section { padding: 2.5rem 0; }
-  .section-title { font-size: 1.5rem; }
   .reading-grid { grid-template-columns: 1fr; }
-}
-
-@media (min-width: 769px) and (max-width: 1024px) {
-  .hero-reading h1 { font-size: 2rem; }
-  .section { padding: 3rem 0; }
 }
 </style>
 
-<div class="reading-wrapper">
+<div class="page-wrapper">
 
-<section class="hero-reading">
+<section class="page-hero">
   <div class="container">
     <h1>Recursos de Pesquisa</h1>
     <p>Materiais de apoio para orientandos e pesquisadores</p>

@@ -6,165 +6,7 @@ author_profile: false
 ---
 
 <style>
-/* Fixed navigation bar */
-.masthead {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  background: #ffffff !important;
-}
-body {
-  padding-top: 70px;
-}
-
-/* Hamburger menu color - match titles */
-.greedy-nav__toggle .navicon,
-.greedy-nav__toggle .navicon::before,
-.greedy-nav__toggle .navicon::after {
-  background: #000000 !important;
-}
-.greedy-nav__toggle:hover .navicon,
-.greedy-nav__toggle:hover .navicon::before,
-.greedy-nav__toggle:hover .navicon::after {
-  background: #0066cc !important;
-}
-.search__toggle { color: #000000 !important; }
-.search__toggle:hover { color: #0066cc !important; }
-.search__toggle svg { fill: #000000 !important; }
-.search__toggle:hover svg { fill: #0066cc !important; }
-
-/* Design System - Azul */
-:root {
-  --primary: #0066cc;
-  --primary-dark: #004499;
-  --primary-light: #0088ee;
-  --background: #FFFFFF;
-  --foreground: #000000;
-  --text-secondary: #666666;
-  --border: #e0e0e0;
-  --card-bg: #f5f5f5;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-}
-
-.pub-wrapper {
-  font-family: var(--font-body);
-  background: var(--background);
-  color: var(--foreground);
-  line-height: 1.6;
-  margin: -2rem;
-}
-
-.pub-wrapper h1, .pub-wrapper h2, .pub-wrapper h3 {
-  font-family: var(--font-body);
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--foreground);
-}
-
-.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-.max-w-6xl { max-width: 72rem; margin: 0 auto; }
-
-/* Hero Section */
-.hero-pub {
-  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-  padding: 4rem 0;
-  text-align: center;
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-pub h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: var(--foreground);
-}
-
-.hero-pub p {
-  font-size: 1.125rem;
-  color: var(--text-secondary);
-  max-width: 600px;
-  margin: 0 auto 2rem auto;
-}
-
-/* Stats Grid */
-.stats-grid {
-  display: flex;
-  justify-content: center;
-  gap: 3rem;
-  margin-top: 2rem;
-}
-
-.stat-item {
-  text-align: center;
-}
-
-.stat-number {
-  font-size: 2.5rem;
-  font-weight: 700;
-  color: var(--primary);
-  display: block;
-}
-
-.stat-label {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-/* Section Styles */
-.section { padding: 4rem 0; }
-
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.section-line { height: 3px; width: 3rem; background: var(--primary); border-radius: 2px; }
-
-.section-label {
-  color: var(--primary);
-  font-size: 0.875rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-weight: 600;
-}
-
-.section-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 2rem;
-  color: var(--foreground);
-}
-
-/* External Links */
-.external-links {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  margin-top: 2rem;
-}
-
-.external-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: var(--primary);
-  color: white;
-  padding: 0.75rem 1.5rem;
-  border-radius: 0.5rem;
-  text-decoration: none;
-  font-weight: 500;
-  transition: all 0.3s ease;
-}
-
-.external-link:hover {
-  background: var(--primary-dark);
-  color: white;
-}
+/* Estilos específicos desta página — design system global em /assets/css/design-system.css */
 
 /* Publication Cards */
 .pub-grid {
@@ -182,7 +24,7 @@ body {
 }
 
 .pub-card:hover {
-  box-shadow: 0 8px 24px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 77, 45, 0.1);
 }
 
 .pub-card.highlight {
@@ -285,49 +127,23 @@ body {
 
 /* Responsive - Mobile First */
 @media (max-width: 480px) {
-  .pub-wrapper { margin: -1rem; }
-  .container { padding: 0 1rem; }
-  .hero-pub { padding: 2rem 0; }
-  .hero-pub h1 { font-size: 1.5rem; }
-  .hero-pub p { font-size: 1rem; }
-  .stats-grid { flex-direction: column; gap: 1rem; }
-  .stat-number { font-size: 1.75rem; }
-  .external-links { flex-direction: column; align-items: stretch; gap: 0.75rem; }
-  .external-link { justify-content: center; padding: 0.6rem 1rem; font-size: 0.9rem; }
-  .section { padding: 2rem 0; }
-  .section-title { font-size: 1.5rem; }
   .pub-card { padding: 1rem; border-radius: 0.75rem; }
   .pub-card .title { font-size: 1rem; }
   .pub-card .badge { top: 0.5rem; right: 0.5rem; font-size: 0.65rem; padding: 0.2rem 0.5rem; }
   .year-title h3 { font-size: 1.25rem; }
   .info-text { font-size: 0.9rem; }
 }
-
-@media (min-width: 481px) and (max-width: 768px) {
-  .pub-wrapper { margin: -1.5rem; }
-  .hero-pub h1 { font-size: 1.75rem; }
-  .stats-grid { flex-direction: column; gap: 1.5rem; }
-  .stat-number { font-size: 2rem; }
-  .external-links { flex-direction: column; align-items: center; }
-  .section { padding: 2.5rem 0; }
-  .section-title { font-size: 1.75rem; }
-}
-
-@media (min-width: 769px) and (max-width: 1024px) {
-  .hero-pub h1 { font-size: 2rem; }
-  .section { padding: 3rem 0; }
-}
 </style>
 
-<div class="pub-wrapper">
+<div class="page-wrapper">
 
-<section class="hero-pub">
+<section class="page-hero">
   <div class="container">
     <h1>Publicações Científicas</h1>
     <p>Produção acadêmica em Engenharia de Software, DevOps, MLOps e Software Livre</p>
     <div class="external-links">
       <a href="https://scholar.google.com/citations?user=_y8XHnAAAAAJ&hl=pt-BR" class="external-link" target="_blank">Google Scholar</a>
-      <a href="http://lattes.cnpq.br/2831991076751452" class="external-link" target="_blank" style="color: white;">Currículo Lattes</a>
+      <a href="http://lattes.cnpq.br/2831991076751452" class="external-link" target="_blank">Currículo Lattes</a>
       <a href="https://books.apple.com/us/author/carla-rocha/id522601238" class="external-link" target="_blank">Apple Books</a>
     </div>
   </div>
@@ -343,27 +159,27 @@ body {
   </div></div>
 </section>
 
-<section class="section" style="background: #f8f9fa;">
+<section class="section" style="background: var(--surface-low);">
   <div class="container"><div class="max-w-6xl">
     <div class="section-header"><div class="section-line"></div><span class="section-label">Destaques</span></div>
     <h2 class="section-title">Publicações de Alto Impacto</h2>
     <div class="pub-grid">
       <div class="pub-card highlight">
-        <span class="badge">743 citações</span>
+        <span class="badge">836 citações</span>
         <div class="year">2019 • ACM Computing Surveys</div>
         <div class="title">A survey of DevOps concepts and challenges</div>
         <div class="authors">L Leite, C Rocha, F Kon, D Milojicic, P Meirelles</div>
         <div class="venue">ACM Computing Surveys (CSUR) 52 (6), 1-35</div>
       </div>
       <div class="pub-card highlight">
-        <span class="badge">33 citações</span>
+        <span class="badge">38 citações</span>
         <div class="year">2019 • OpenSym</div>
         <div class="title">FLOSS FAQ chatbot project reuse: how to allow nonexperts to develop a chatbot</div>
         <div class="authors">ART de Lacerda, CSR Aguiar</div>
         <div class="venue">Proceedings of the 15th International Symposium on Open Collaboration</div>
       </div>
       <div class="pub-card highlight">
-        <span class="badge">29 citações</span>
+        <span class="badge">33 citações</span>
         <div class="year">2021 • ICSE-SEET</div>
         <div class="title">Qualifying software engineers undergraduates in DevOps</div>
         <div class="authors">I Alves, C Rocha</div>
@@ -379,6 +195,19 @@ body {
     <h2 class="section-title">Lista Completa de Publicações</h2>
     
     <div class="year-group">
+      <div class="year-title"><h3>2026</h3><span class="count">1</span></div>
+      <div class="pub-grid">
+        <div class="pub-card">
+          <div class="year">WSESE '26 (IEEE/ACM, co-localizado com o ICSE)</div>
+          <div class="title"><a href="https://doi.org/10.1145/3786149.3788307" target="_blank">Operationalizing Software Engineering Theories for Practical Validation</a></div>
+          <div class="authors">I Alves, F Kon, J Díaz, C Rocha</div>
+          <div class="venue">International Workshop on Methodological Issues with Empirical Studies in Software Engineering</div>
+          <span class="citations">1 citação</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="year-group">
       <div class="year-title"><h3>2025</h3><span class="count">4</span></div>
       <div class="pub-grid">
         <div class="pub-card">
@@ -388,21 +217,22 @@ body {
           <span class="citations">Novo</span>
         </div>
         <div class="pub-card">
-          <div class="year">Conference Paper</div>
-          <div class="title">From Pre-labeling to Production: Engineering Lessons from a Machine Learning Pipeline in the Public Sector</div>
-          <div class="authors">C Rocha et al.</div>
-          <span class="citations">Novo</span>
-        </div>
-        <div class="pub-card">
-          <div class="year">Conference Paper</div>
-          <div class="title">Semantic Clustering of Civic Proposals: A Case Study on Brazil's National Participation Platform</div>
-          <div class="authors">C Rocha et al.</div>
+          <div class="year">arXiv preprint</div>
+          <div class="title"><a href="https://arxiv.org/abs/2511.01545" target="_blank">From Pre-labeling to Production: Engineering Lessons from a Machine Learning Pipeline in the Public Sector</a></div>
+          <div class="authors">R Ferreira, G da Silva, C Rocha, G Pinto</div>
           <span class="citations">1 citação</span>
         </div>
         <div class="pub-card">
-          <div class="year">Technical Report</div>
+          <div class="year">arXiv preprint</div>
+          <div class="title"><a href="https://arxiv.org/abs/2509.21292" target="_blank">Semantic Clustering of Civic Proposals: A Case Study on Brazil's National Participation Platform</a></div>
+          <div class="authors">R Ferreira, G da Silva, C Rocha, G Pinto</div>
+          <span class="citations">1 citação</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">LASDiGov 2025</div>
           <div class="title">Plataforma de Integração de Sistemas Estruturantes da Execução Financeira Federal</div>
-          <div class="authors">C Rocha et al.</div>
+          <div class="authors">I Alves, J Egewarth, L Bellix, A Reis, C Rocha</div>
+          <div class="venue">Latin American Symposium on Digital Government</div>
           <span class="citations">Novo</span>
         </div>
       </div>
@@ -415,7 +245,7 @@ body {
           <div class="year">Journal of Systems and Software</div>
           <div class="title">Harmonizing DevOps taxonomies—A grounded theory study</div>
           <div class="authors">J Díaz, J Pérez, I Alves, F Kon, L Leite, P Meirelles, C Rocha</div>
-          <span class="citations">23 citações</span>
+          <span class="citations">27 citações</span>
         </div>
       </div>
     </div>
@@ -427,13 +257,19 @@ body {
           <div class="year">IEEE Transactions on Engineering Management</div>
           <div class="title">Practices for managing machine learning products: A multivocal literature review</div>
           <div class="authors">I Alves, LAF Leite, P Meirelles, F Kon, CSR Aguiar</div>
-          <span class="citations">15 citações</span>
+          <span class="citations">27 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">IEEE Transactions on Engineering Management</div>
           <div class="title">When technical solutions are not enough: using software concepts to analyze challenges at delivery processes</div>
           <div class="authors">TP Vidigal, W Prodanov, CSR Aguiar</div>
-          <span class="citations">1 citação</span>
+          <span class="citations">2 citações</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">TechRxiv</div>
+          <div class="title">Learning DevOps with an industrial perspective in the software engineering curricula</div>
+          <div class="authors">C Rocha, I Alves, JE Pérez-Martínez, J Díaz</div>
+          <span class="citations">2 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">Conference Paper</div>
@@ -451,13 +287,19 @@ body {
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2021</h3><span class="count">2</span></div>
+      <div class="year-title"><h3>2021</h3><span class="count">3</span></div>
       <div class="pub-grid">
         <div class="pub-card">
           <div class="year">ICSE-SEET</div>
           <div class="title">Qualifying software engineers undergraduates in DevOps—challenges of introducing technical and non-technical concepts</div>
           <div class="authors">I Alves, C Rocha</div>
-          <span class="citations">29 citações</span>
+          <span class="citations">33 citações</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">WBMA (Brazilian Workshop on Agile Methods)</div>
+          <div class="title">Assuring the Evolvability of Legacy Systems in DevOps Transformation/Adoption: Insights of an Experience Report</div>
+          <div class="authors">I Alves, C Rocha</div>
+          <span class="citations">1 citação</span>
         </div>
         <div class="pub-card">
           <div class="year">IFIP OSS Conference</div>
@@ -475,37 +317,37 @@ body {
           <div class="year">ACM Computing Surveys</div>
           <div class="title">A survey of DevOps concepts and challenges</div>
           <div class="authors">L Leite, C Rocha, F Kon, D Milojicic, P Meirelles</div>
-          <span class="citations">743 citações</span>
+          <span class="citations">836 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">OpenSym</div>
           <div class="title">FLOSS FAQ chatbot project reuse: how to allow nonexperts to develop a chatbot</div>
           <div class="authors">ART de Lacerda, CSR Aguiar</div>
-          <span class="citations">33 citações</span>
+          <span class="citations">38 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">ICCSA</div>
           <div class="title">A students' perspective of native and cross-platform approaches for mobile application development</div>
           <div class="authors">P Meirelles, CSR Aguiar, F Assis, R Siqueira, A Goldman</div>
-          <span class="citations">21 citações</span>
+          <span class="citations">23 citações</span>
         </div>
       </div>
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2016</h3><span class="count">2</span></div>
+      <div class="year-title"><h3>2016</h3><span class="count">1</span></div>
       <div class="pub-grid">
         <div class="pub-card">
           <div class="year">Universitas Psychologica</div>
           <div class="title">A influência da intensidade emocional no reconhecimento de emoções em faces por crianças brasileiras</div>
           <div class="authors">JS Rocha Aguiar, AI de Paiva Silva, CS Rocha Aguiar, N Torro-Alves, W Cristina de Souza</div>
-          <span class="citations">16 citações</span>
+          <span class="citations">17 citações</span>
         </div>
       </div>
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2014-2015</h3><span class="count">3</span></div>
+      <div class="year-title"><h3>2014-2015</h3><span class="count">2</span></div>
       <div class="pub-grid">
         <div class="pub-card">
           <div class="year">SPIE 2015</div>
@@ -517,7 +359,7 @@ body {
           <div class="year">SPIE 2014</div>
           <div class="title">Embodiments, visualizations, and immersion with enactive affective systems</div>
           <div class="authors">D Domingues, CJ Miosso, SF Rodrigues, CSR Aguiar, TF Lucena, M Miranda, AF Rocha, R Raskar</div>
-          <span class="citations">19 citações</span>
+          <span class="citations">20 citações</span>
         </div>
       </div>
     </div>
@@ -529,7 +371,7 @@ body {
           <div class="year">SBAI</div>
           <div class="title">Planejamento de trajetória para o robô omni utilizando o algoritmo mapa de rotas probabilístico</div>
           <div class="authors">BV Adôrno, CSR Aguiar, GA Borges</div>
-          <span class="citations">10 citações</span>
+          <span class="citations">9 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">IEEE/RSJ IROS</div>

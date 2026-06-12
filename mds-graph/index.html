@@ -304,6 +304,7 @@
         <a href="/reading/">Leituras</a>
         <a href="/misc/">Misc</a>
         <a href="/mds-graph/" class="active">MDS Graph</a>
+        <a href="/lab-livre-graph/">Lab Livre Graph</a>
         <a href="/about/">Sobre</a>
       </div>
     </div>
@@ -431,7 +432,7 @@
         weight: e.repos.length
       }));
       
-      // Posicionar nós inicialmente em círculo para carregar mais rápido
+      // Posicionar nós inicialmente em círculo
       const numNodes = graphNodes.length;
       graphNodes.forEach((node, i) => {
         const angle = (i / numNodes) * 2 * Math.PI;
@@ -440,19 +441,25 @@
         node.y = height/2 + radius * Math.sin(angle);
       });
 
-      // Criar simulação de força (otimizada para carga rápida)
+      // Criar simulação de força (máxima performance)
       simulation = d3.forceSimulation(graphNodes)
         .force('link', d3.forceLink(graphLinks)
           .id(d => d.id)
-          .distance(100)
-          .strength(0.2))
+          .distance(80)
+          .strength(0.3))
         .force('charge', d3.forceManyBody()
-          .strength(-200)
-          .distanceMax(300)
-          .theta(0.9))
+          .strength(-150)
+          .distanceMax(200)
+          .theta(0.95))
         .force('center', d3.forceCenter(width / 2, height / 2))
-        .alphaDecay(0.05)
-        .velocityDecay(0.5);
+        .alphaMin(0.01)
+        .alphaDecay(0.08)
+        .velocityDecay(0.6);
+      
+      // Pré-calcular posições (roda simulação sem renderizar)
+      simulation.stop();
+      for (let i = 0; i < 150; i++) simulation.tick();
+      simulation.alpha(0.3).restart();
       
       // Criar links
       links = g.append('g')
@@ -477,22 +484,13 @@
           .on('drag', dragged)
           .on('end', dragended));
       
-      // Adicionar círculo de fundo com brilho
+      // Adicionar círculo simples (sem efeitos)
       nodes.append('circle')
-        .attr('r', 24)
-        .attr('fill', 'rgba(0, 102, 204, 0.2)')
-        .attr('stroke', '#0066cc')
-        .attr('stroke-width', 2);
-      
-      // Adicionar imagem do avatar
-      nodes.append('image')
-        .attr('class', 'node-image')
-        .attr('href', d => d.avatar)
-        .attr('width', 40)
-        .attr('height', 40)
-        .attr('x', -20)
-        .attr('y', -20)
-        .attr('clip-path', 'url(#avatar-clip)')
+        .attr('r', 20)
+        .attr('fill', '#0066cc')
+        .attr('stroke', '#fff')
+        .attr('stroke-width', 2)
+        .style('cursor', 'pointer')
         .on('mouseover', showTooltip)
         .on('mouseout', hideTooltip)
         .on('click', (event, d) => {

@@ -6,120 +6,7 @@ author_profile: false
 ---
 
 <style>
-/* Fixed navigation bar */
-.masthead {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  background: #ffffff !important;
-}
-body {
-  padding-top: 70px;
-}
-
-/* Hamburger menu color - match titles */
-.greedy-nav__toggle .navicon,
-.greedy-nav__toggle .navicon::before,
-.greedy-nav__toggle .navicon::after {
-  background: #000000 !important;
-}
-.greedy-nav__toggle:hover .navicon,
-.greedy-nav__toggle:hover .navicon::before,
-.greedy-nav__toggle:hover .navicon::after {
-  background: #0066cc !important;
-}
-.search__toggle { color: #000000 !important; }
-.search__toggle:hover { color: #0066cc !important; }
-.search__toggle svg { fill: #000000 !important; }
-.search__toggle:hover svg { fill: #0066cc !important; }
-
-/* Design System - Azul */
-:root {
-  --primary: #0066cc;
-  --primary-dark: #004499;
-  --primary-light: #0088ee;
-  --background: #FFFFFF;
-  --foreground: #000000;
-  --text-secondary: #666666;
-  --border: #e0e0e0;
-  --card-bg: #f5f5f5;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-}
-
-.students-wrapper {
-  font-family: var(--font-body);
-  background: var(--background);
-  color: var(--foreground);
-  line-height: 1.6;
-  margin: -2rem;
-}
-
-.students-wrapper h1, .students-wrapper h2, .students-wrapper h3 {
-  font-family: var(--font-body);
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--foreground);
-}
-
-.container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
-.max-w-6xl { max-width: 72rem; margin: 0 auto; }
-
-/* Hero Section */
-.hero-students {
-  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
-  padding: 4rem 0;
-  text-align: center;
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-students h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: var(--foreground);
-}
-
-.hero-students p {
-  font-size: 1.125rem;
-  color: var(--text-secondary);
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-/* Section Styles */
-.section { padding: 4rem 0; }
-
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.section-line { height: 3px; width: 3rem; background: var(--primary); border-radius: 2px; }
-
-.section-label {
-  color: var(--primary);
-  font-size: 0.875rem;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  font-weight: 600;
-}
-
-.section-title {
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
-  color: var(--foreground);
-}
-
-.section-desc {
-  color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1.7;
-  margin-bottom: 2rem;
-}
+/* Estilos específicos desta página — design system global em /assets/css/design-system.css */
 
 /* Skills Grid */
 .skills-grid {
@@ -137,7 +24,7 @@ body {
 }
 
 .skill-card:hover {
-  box-shadow: 0 8px 24px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 77, 45, 0.1);
 }
 
 .skill-card h3 {
@@ -184,7 +71,7 @@ body {
 }
 
 .cta-button:hover {
-  background: #f0f0f0;
+  background: var(--card-bg);
   transform: translateY(-2px);
 }
 
@@ -204,7 +91,7 @@ body {
 }
 
 .student-card:hover {
-  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 77, 45, 0.1);
 }
 
 .student-card .name {
@@ -220,7 +107,7 @@ body {
 }
 
 .student-card.highlight {
-  background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+  background: rgba(0, 77, 45, 0.05);
   border: 2px dashed var(--primary);
 }
 
@@ -264,13 +151,6 @@ body {
 
 /* Responsive - Mobile First */
 @media (max-width: 480px) {
-  .students-wrapper { margin: -1rem; }
-  .container { padding: 0 1rem; }
-  .hero-students { padding: 2rem 0; }
-  .hero-students h1 { font-size: 1.5rem; }
-  .hero-students p { font-size: 1rem; }
-  .section { padding: 2rem 0; }
-  .section-title { font-size: 1.5rem; }
   .skills-grid { grid-template-columns: 1fr; gap: 1rem; }
   .skill-card { padding: 1rem; }
   .skill-card h3 { font-size: 1rem; }
@@ -284,31 +164,21 @@ body {
 }
 
 @media (min-width: 481px) and (max-width: 768px) {
-  .students-wrapper { margin: -1.5rem; }
-  .hero-students h1 { font-size: 1.75rem; }
-  .section { padding: 2.5rem 0; }
-  .section-title { font-size: 1.75rem; }
   .skills-grid { grid-template-columns: 1fr; }
   .students-grid { grid-template-columns: repeat(2, 1fr); }
   .research-grid { grid-template-columns: 1fr; }
 }
 
 @media (min-width: 769px) and (max-width: 1024px) {
-  .hero-students h1 { font-size: 2rem; }
-  .section { padding: 3rem 0; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .students-grid { grid-template-columns: repeat(3, 1fr); }
   .research-grid { grid-template-columns: 1fr; }
 }
-
-@media (max-width: 480px) {
-  .students-grid { grid-template-columns: 1fr; }
-}
 </style>
 
-<div class="students-wrapper">
+<div class="page-wrapper">
 
-<section class="hero-students">
+<section class="page-hero">
   <div class="container">
     <h1>Oportunidades de Pesquisa</h1>
     <p>Junte-se ao nosso grupo de pesquisa em software livre e inovação tecnológica</p>
@@ -368,7 +238,7 @@ body {
   </div></div>
 </section>
 
-<section class="section" style="background: #f8f9fa;">
+<section class="section" style="background: var(--surface-low);">
   <div class="container"><div class="max-w-6xl">
     <div class="section-header"><div class="section-line"></div><span class="section-label">Orientandos</span></div>
     <h2 class="section-title">Alunos Atuais</h2>
@@ -443,7 +313,7 @@ body {
   </div></div>
 </section>
 
-<section class="section" style="background: #f8f9fa;">
+<section class="section" style="background: var(--surface-low);">
   <div class="container"><div class="max-w-6xl">
     <div class="section-header"><div class="section-line"></div><span class="section-label">Temas</span></div>
     <h2 class="section-title">Interesses de Pesquisa</h2>

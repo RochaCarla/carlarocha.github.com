@@ -1,0 +1,15 @@
+# Scripts com tokens/credenciais
+lab-livre-graph/mine-graph.js
+
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/

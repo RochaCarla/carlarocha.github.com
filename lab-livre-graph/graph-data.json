@@ -1,0 +1,3065 @@
+{
+  "nodes": [
+    {
+      "id": "Miguel Arthur",
+      "username": "Miguel Arthur",
+      "avatar": "https://www.gravatar.com/avatar/bc33d74dfd9ec7a3b9d50814b734b293?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Beatriz Lins",
+      "username": "Beatriz Lins",
+      "avatar": "https://www.gravatar.com/avatar/f7ed96d066e948fc86a300916764160b?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "pinos",
+      "username": "pinos",
+      "avatar": "https://www.gravatar.com/avatar/a8bd76fe530949efcf6f6264715cec55?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Arthurlima544",
+      "username": "Arthurlima544",
+      "avatar": "https://www.gravatar.com/avatar/36f9254e8630dbfaf2653f1e8cc7fe90?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Arthur Lima",
+      "username": "Arthur Lima",
+      "avatar": "https://www.gravatar.com/avatar/722558b74bc42b75b7e8e1e8bc4f554f?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 1,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "chaydson",
+      "username": "chaydson",
+      "avatar": "https://www.gravatar.com/avatar/1055da03f4eeaa2e30925c6f588d98cc?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 2,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Giovanni Giampauli",
+      "username": "Giovanni Giampauli",
+      "avatar": "https://www.gravatar.com/avatar/346ef33c7f9965075661929b0d717f42?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 2,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Guilherme Barbosa Ferreira",
+      "username": "Guilherme Barbosa Ferreira",
+      "avatar": "https://www.gravatar.com/avatar/d25ed25f7d03f815e71329d4b37d67c9?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 2,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Gabriel Sabanai",
+      "username": "Gabriel Sabanai",
+      "avatar": "https://www.gravatar.com/avatar/5a4a4a0b33428fae043d740729fa6c3d?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 2,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "wildemberg-sales",
+      "username": "wildemberg-sales",
+      "avatar": "https://www.gravatar.com/avatar/37b04cc88876bd05d3ead02bc66c4296?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 2,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "yanzin00",
+      "username": "yanzin00",
+      "avatar": "https://www.gravatar.com/avatar/e29597d7d55d303d5683ac10eef7f078?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 5,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "suzaneduarte",
+      "username": "suzaneduarte",
+      "avatar": "https://www.gravatar.com/avatar/c6bda23c7e52accf15f572bda2c6995e?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 7,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Gui-fga",
+      "username": "Gui-fga",
+      "avatar": "https://www.gravatar.com/avatar/09db6aa5c3c934382c7c229eb50254dc?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 8,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "dudaa28",
+      "username": "dudaa28",
+      "avatar": "https://www.gravatar.com/avatar/d049a2e0d6e96e8f8fccc6f9f3932e5e?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 9,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Marina",
+      "username": "Marina",
+      "avatar": "https://www.gravatar.com/avatar/0651fac6fded08ee35b2a861ff75d804?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 20,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Vinicius Oliveira",
+      "username": "Vinicius Oliveira",
+      "avatar": "https://www.gravatar.com/avatar/566105e7d9f2c5ab33f2dc2d81f4d858?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 23,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "gaubiela",
+      "username": "gaubiela",
+      "avatar": "https://www.gravatar.com/avatar/73069eea9d3fe2cf0f3f253f77d459b2?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 26,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Guilherme Fernandes",
+      "username": "Guilherme Fernandes",
+      "avatar": "https://www.gravatar.com/avatar/737a685313670e23971cc07bcea89b09?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 28,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "raqueleucaria",
+      "username": "raqueleucaria",
+      "avatar": "https://www.gravatar.com/avatar/cec31aa2a494e505364c299e35bd63ed?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 32,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Medeiros",
+      "username": "Medeiros",
+      "avatar": "https://www.gravatar.com/avatar/8c685a0963a234c7bde119f4e58b7787?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 63,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Leonardo Lago Moreno",
+      "username": "Leonardo Lago Moreno",
+      "avatar": "https://www.gravatar.com/avatar/8b3021282b1446924634295478daeffe?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 183,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Eduardo Nunes",
+      "username": "Eduardo Nunes",
+      "avatar": "https://www.gravatar.com/avatar/e32ca14606d9797e4f5639ee1eef35c6?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 197,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Geovane Freitas",
+      "username": "Geovane Freitas",
+      "avatar": "https://www.gravatar.com/avatar/5df2af501320f4539f7b332154ce3883?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 209,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "MaiconMares",
+      "username": "MaiconMares",
+      "avatar": "https://www.gravatar.com/avatar/8bc3c2f632556207b8a22af2029de4ba?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 237,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "VictorJorgeFGA",
+      "username": "VictorJorgeFGA",
+      "avatar": "https://www.gravatar.com/avatar/225606045b55c39b0217d85196b80b00?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 274,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "Gustavo Henrique",
+      "username": "Gustavo Henrique",
+      "avatar": "https://www.gravatar.com/avatar/2343b9341d1ba4adc438eea294eb1942?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 282,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "id": "VitorB2002",
+      "username": "VitorB2002",
+      "avatar": "https://www.gravatar.com/avatar/75b968a20477cc36012691f8d1293709?d=identicon&s=100",
+      "url": "https://gitlab.com/lappis-unb/decidimbr/decidim-govbr",
+      "commits": 382,
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "Miguel Arthur",
+      "target": "Beatriz Lins",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "pinos",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Arthurlima544",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Arthur Lima",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "chaydson",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Miguel Arthur",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "pinos",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Arthurlima544",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Arthur Lima",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "chaydson",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Beatriz Lins",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Arthurlima544",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Arthur Lima",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "chaydson",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "pinos",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Arthur Lima",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "chaydson",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthurlima544",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "chaydson",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Arthur Lima",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Giovanni Giampauli",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "chaydson",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Guilherme Barbosa Ferreira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Giovanni Giampauli",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Gabriel Sabanai",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Barbosa Ferreira",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "wildemberg-sales",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gabriel Sabanai",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "yanzin00",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "wildemberg-sales",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "suzaneduarte",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "yanzin00",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Gui-fga",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "suzaneduarte",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "dudaa28",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gui-fga",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Marina",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "dudaa28",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Vinicius Oliveira",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Marina",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "gaubiela",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Vinicius Oliveira",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Guilherme Fernandes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "gaubiela",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "raqueleucaria",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Guilherme Fernandes",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "Medeiros",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "raqueleucaria",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "Leonardo Lago Moreno",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Medeiros",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "Eduardo Nunes",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Leonardo Lago Moreno",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Eduardo Nunes",
+      "target": "Geovane Freitas",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Eduardo Nunes",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Eduardo Nunes",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Eduardo Nunes",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Eduardo Nunes",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Geovane Freitas",
+      "target": "MaiconMares",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Geovane Freitas",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Geovane Freitas",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Geovane Freitas",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "MaiconMares",
+      "target": "VictorJorgeFGA",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "MaiconMares",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "MaiconMares",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "VictorJorgeFGA",
+      "target": "Gustavo Henrique",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "VictorJorgeFGA",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    },
+    {
+      "source": "Gustavo Henrique",
+      "target": "VitorB2002",
+      "weight": 1,
+      "repos": [
+        "brasilparticipativo"
+      ]
+    }
+  ],
+  "metadata": {
+    "project": "brasilparticipativo",
+    "projectPath": "lappis-unb/decidimbr/decidim-govbr",
+    "platform": "GitLab",
+    "totalContributors": 27,
+    "totalConnections": 351,
+    "minedAt": "2026-01-14T04:58:25.968Z"
+  }
+}

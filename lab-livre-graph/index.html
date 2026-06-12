@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Livre Graph - Contribuições LAPPIS</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #ffffff;
+      min-height: 100vh;
+      overflow: hidden;
+      color: #333;
+    }
+    .top-nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: #ffffff;
+      border-bottom: 1px solid #e0e0e0;
+      padding: 0.75rem 1.5rem;
+      display: flex; align-items: center;
+    }
+    .top-nav .nav-inner {
+      max-width: 1400px; margin: 0 auto; display: flex;
+      align-items: center; gap: 2rem; width: 100%;
+    }
+    .top-nav .site-title {
+      font-weight: 700; font-size: 1.1rem; color: #000; text-decoration: none;
+    }
+    .top-nav .site-title:hover { color: #0066cc; }
+    .top-nav .nav-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .top-nav .nav-links a {
+      color: #000; text-decoration: none; font-size: 0.9rem;
+    }
+    .top-nav .nav-links a:hover { color: #0066cc; }
+    .top-nav .nav-links a.active { color: #0066cc; font-weight: 600; }
+    .header {
+      position: fixed; top: 50px; left: 0; right: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 15px 30px;
+      display: flex; justify-content: space-between; align-items: center;
+      border-bottom: 1px solid rgba(0,0,0,0.1);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .header h1 { font-size: 1.5rem; font-weight: 600; color: #333; }
+    .header h1 span { color: #0066cc; }
+    .stats { display: flex; gap: 30px; }
+    .stat { text-align: center; }
+    .stat-value { font-size: 1.8rem; font-weight: 700; color: #0066cc; }
+    .stat-label { font-size: 0.75rem; color: rgba(0,0,0,0.6); text-transform: uppercase; letter-spacing: 1px; }
+    #canvas { position: fixed; top: 0; left: 0; }
+    .tooltip {
+      position: absolute; background: rgba(0,0,0,0.9); border: 1px solid #0066cc;
+      border-radius: 12px; padding: 15px; color: #fff;
+      pointer-events: none; opacity: 0; transition: opacity 0.3s;
+      max-width: 300px; z-index: 1000;
+    }
+    .tooltip.visible { opacity: 1; }
+    .tooltip-name { font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; color: #fff; }
+    .tooltip-repos { color: rgba(255,255,255,0.8); font-size: 0.85rem; }
+    .tooltip-repos strong { color: #0066cc; }
+    .controls {
+      position: fixed; bottom: 20px; left: 20px; z-index: 100;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .control-btn {
+      background: rgba(0, 102, 204, 0.1); border: 1px solid #0066cc;
+      color: #333; padding: 10px 20px; border-radius: 8px;
+      cursor: pointer; font-size: 0.9rem; transition: all 0.3s;
+    }
+    .control-btn:hover { background: rgba(0, 102, 204, 0.3); transform: translateX(5px); }
+    .legend {
+      position: fixed; bottom: 20px; right: 20px; z-index: 100;
+      background: rgba(255,255,255,0.95); backdrop-filter: blur(10px);
+      padding: 15px; border-radius: 12px;
+      border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .legend-title { margin-bottom: 10px; font-weight: 600; color: #333; font-size: 0.9rem; }
+    .legend-item { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; color: rgba(0,0,0,0.7); font-size: 0.8rem; }
+    .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+    .legend-dot.small { background: #0066cc; width: 8px; height: 8px; }
+    .legend-dot.large { background: #0066cc; }
+    .loading {
+      position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      text-align: center; z-index: 300; color: #333; font-size: 1.5rem;
+    }
+    .loading-spinner {
+      width: 50px; height: 50px; border: 3px solid rgba(0,102,204,0.3);
+      border-top-color: #0066cc; border-radius: 50%;
+      animation: spin 1s linear infinite; margin: 0 auto 20px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .search-box {
+      position: fixed; top: 115px; right: 20px; z-index: 100;
+    }
+    .search-box input {
+      background: #fff; border: 1px solid #e0e0e0;
+      color: #333; padding: 10px 15px; border-radius: 8px; width: 200px;
+      font-size: 0.9rem; box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .search-box input::placeholder { color: rgba(0,0,0,0.4); }
+    .search-box input:focus { outline: none; border-color: #0066cc; }
+  </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <a href="/" class="site-title">Carla Rocha</a>
+      <div class="nav-links">
+        <a href="/projects/">Pesquisa</a>
+        <a href="/publications/">Publicações</a>
+        <a href="/students/">Oportunidades</a>
+        <a href="/teaching/">Aulas</a>
+        <a href="/reading/">Leituras</a>
+        <a href="/misc/">Misc</a>
+        <a href="/mds-graph/">MDS Graph</a>
+        <a href="/lab-livre-graph/" class="active">Lab Livre Graph</a>
+        <a href="/about/">Sobre</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="header">
+    <h1>Rede de Colaboração - <span>LAPPIS GitLab</span></h1>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-value" id="contributors-count">-</div>
+        <div class="stat-label">Contribuidores</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="connections-count">-</div>
+        <div class="stat-label">Conexões</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="repos-count">-</div>
+        <div class="stat-label">Projetos</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="search" placeholder="Buscar contribuidor..." />
+  </div>
+  
+  <div class="controls">
+    <button class="control-btn" onclick="resetView()">🔄 Resetar Zoom</button>
+  </div>
+  
+  <div class="legend">
+    <div class="legend-title">Tamanho do nó</div>
+    <div class="legend-item"><div class="legend-dot small"></div> Poucos projetos</div>
+    <div class="legend-item"><div class="legend-dot large"></div> Muitos projetos</div>
+  </div>
+  
+  <div class="tooltip" id="tooltip">
+    <div class="tooltip-name" id="tooltip-name"></div>
+    <div class="tooltip-repos" id="tooltip-repos"></div>
+  </div>
+  
+  <div class="loading" id="loading">
+    <div class="loading-spinner"></div>
+    <div>Carregando grafo...</div>
+  </div>
+  
+  <canvas id="canvas"></canvas>
+  
+  <script>
+    // Estado global
+    let graphData = null;
+    let graphNodes = [];
+    let graphLinks = [];
+    let transform = { x: 0, y: 0, k: 1 };
+    let isPaused = false;
+    let hoveredNode = null;
+    let searchTerm = '';
+    let animationId = null;
+    
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+    
+    // Configuração
+    const config = {
+      nodeRadius: 30,
+      repulsion: 800,
+      linkDistance: 120,
+      backgroundColor: '#ffffff',
+      nodeColor: '#0066cc',
+      nodeHighlight: '#ff6b6b',
+      linkColor: 'rgba(0, 102, 204, 0.2)'
+    };
+    
+    // Cache de imagens
+    const imageCache = new Map();
+    
+    // Resize canvas
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+    
+    // Carregar dados
+    async function loadData() {
+      try {
+        const response = await fetch('graph-data.json');
+        graphData = await response.json();
+        initGraph();
+      } catch (error) {
+        document.getElementById('loading').innerHTML = '<div style="color:#e24329;">Erro ao carregar dados</div>';
+      }
+    }
+    
+    // Inicializar grafo
+    function initGraph() {
+      document.getElementById('loading').style.display = 'none';
+      document.getElementById('contributors-count').textContent = graphData.metadata.totalContributors;
+      document.getElementById('connections-count').textContent = graphData.metadata.totalConnections;
+      document.getElementById('repos-count').textContent = graphData.metadata.project || graphData.metadata.totalRepos;
+      
+      const width = canvas.width;
+      const height = canvas.height;
+      
+      // Criar mapa de índices para links
+      const nodeMap = new Map();
+      graphData.nodes.forEach((n, i) => nodeMap.set(n.id, i));
+      
+      // Preparar nós com posição inicial bem espaçada
+      const cols = Math.ceil(Math.sqrt(graphData.nodes.length));
+      const spacing = 150;
+      const startX = width/2 - (cols * spacing) / 2;
+      const startY = height/2 - (cols * spacing) / 2;
+      
+      graphNodes = graphData.nodes.map((n, i) => {
+        const col = i % cols;
+        const row = Math.floor(i / cols);
+        return {
+          ...n,
+          x: startX + col * spacing + (Math.random() - 0.5) * 30,
+          y: startY + row * spacing + (Math.random() - 0.5) * 30,
+          vx: 0, vy: 0,
+          radius: config.nodeRadius
+        };
+      });
+      
+      // Pré-carregar imagens
+      for (const node of graphNodes) {
+        if (node.avatar) {
+          const img = new Image();
+          img.crossOrigin = 'anonymous';
+          img.src = node.avatar;
+          img.onload = () => imageCache.set(node.id, img);
+        }
+      }
+      
+      // Preparar links (limitar para performance)
+      const maxLinks = 5000;
+      const sortedEdges = [...graphData.edges].sort((a, b) => b.repos.length - a.repos.length);
+      graphLinks = sortedEdges.slice(0, maxLinks).map(e => ({
+        source: nodeMap.get(e.source),
+        target: nodeMap.get(e.target),
+        weight: e.repos.length,
+        repos: e.repos
+      })).filter(l => l.source !== undefined && l.target !== undefined);
+      
+      // Renderizar imediatamente (sem simulação)
+      render();
+    }
+    
+    // Renderizar
+    function render() {
+      ctx.fillStyle = config.backgroundColor;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      
+      ctx.save();
+      ctx.translate(transform.x, transform.y);
+      ctx.scale(transform.k, transform.k);
+      
+      // Desenhar links
+      ctx.strokeStyle = config.linkColor;
+      ctx.lineWidth = 0.5;
+      ctx.beginPath();
+      for (const link of graphLinks) {
+        const source = graphNodes[link.source];
+        const target = graphNodes[link.target];
+        if (!source || !target) continue;
+        
+        // Destacar links do nó hover
+        if (hoveredNode && (link.source === hoveredNode.index || link.target === hoveredNode.index)) {
+          continue; // Desenhar depois
+        }
+        ctx.moveTo(source.x, source.y);
+        ctx.lineTo(target.x, target.y);
+      }
+      ctx.stroke();
+      
+      // Links destacados
+      if (hoveredNode) {
+        ctx.strokeStyle = 'rgba(252, 163, 38, 0.6)';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        for (const link of graphLinks) {
+          if (link.source === hoveredNode.index || link.target === hoveredNode.index) {
+            const source = graphNodes[link.source];
+            const target = graphNodes[link.target];
+            ctx.moveTo(source.x, source.y);
+            ctx.lineTo(target.x, target.y);
+          }
+        }
+        ctx.stroke();
+      }
+      
+      // Desenhar nós
+      for (let i = 0; i < graphNodes.length; i++) {
+        const node = graphNodes[i];
+        const isHovered = hoveredNode && hoveredNode.index === i;
+        const isConnected = hoveredNode && graphLinks.some(l => 
+          (l.source === hoveredNode.index && l.target === i) ||
+          (l.target === hoveredNode.index && l.source === i)
+        );
+        const matchesSearch = searchTerm && node.id.toLowerCase().includes(searchTerm.toLowerCase());
+        
+        const r = node.radius;
+        
+        // Desenhar borda/highlight primeiro
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, r + 3, 0, Math.PI * 2);
+        if (isHovered) {
+          ctx.strokeStyle = config.nodeHighlight;
+          ctx.lineWidth = 4;
+        } else if (isConnected) {
+          ctx.strokeStyle = config.nodeHighlight;
+          ctx.lineWidth = 3;
+        } else if (matchesSearch) {
+          ctx.strokeStyle = '#00ff88';
+          ctx.lineWidth = 3;
+        } else {
+          ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+          ctx.lineWidth = 2;
+        }
+        ctx.stroke();
+        
+        // Desenhar imagem ou círculo de fallback
+        const img = imageCache.get(node.id);
+        if (img && img.complete) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, r, 0, Math.PI * 2);
+          ctx.clip();
+          ctx.drawImage(img, node.x - r, node.y - r, r * 2, r * 2);
+          ctx.restore();
+        } else {
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, r, 0, Math.PI * 2);
+          ctx.fillStyle = config.nodeColor;
+          ctx.fill();
+          // Inicial do nome
+          ctx.fillStyle = '#fff';
+          ctx.font = 'bold 14px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(node.id.charAt(0).toUpperCase(), node.x, node.y);
+        }
+        
+        // Nome do nó sempre visível (abaixo do nó)
+        ctx.fillStyle = '#333';
+        ctx.font = '10px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        const displayName = node.id.length > 15 ? node.id.substring(0, 12) + '...' : node.id;
+        ctx.fillText(displayName, node.x, node.y + r + 6);
+      }
+      
+      ctx.restore();
+    }
+    
+    // Redesenhar quando necessário
+    function redraw() {
+      render();
+    }
+    
+    // Encontrar nó sob o mouse
+    function getNodeAtPosition(x, y) {
+      const mx = (x - transform.x) / transform.k;
+      const my = (y - transform.y) / transform.k;
+      
+      for (let i = graphNodes.length - 1; i >= 0; i--) {
+        const node = graphNodes[i];
+        const dx = mx - node.x;
+        const dy = my - node.y;
+        if (dx * dx + dy * dy < node.radius * node.radius * 4) {
+          return { ...node, index: i };
+        }
+      }
+      return null;
+    }
+    
+    // Eventos do mouse
+    let isDragging = false;
+    let dragStart = { x: 0, y: 0 };
+    
+    canvas.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      dragStart = { x: e.clientX - transform.x, y: e.clientY - transform.y };
+    });
+    
+    canvas.addEventListener('mousemove', (e) => {
+      if (isDragging) {
+        transform.x = e.clientX - dragStart.x;
+        transform.y = e.clientY - dragStart.y;
+        render();
+      } else {
+        const node = getNodeAtPosition(e.clientX, e.clientY);
+        hoveredNode = node;
+        canvas.style.cursor = node ? 'pointer' : 'grab';
+        
+        const tooltip = document.getElementById('tooltip');
+        if (node) {
+          document.getElementById('tooltip-name').textContent = node.id;
+          const info = node.commits 
+            ? `<strong>${node.commits}</strong> commits`
+            : `<strong>${node.repoCount || 0}</strong> projeto(s)`;
+          document.getElementById('tooltip-repos').innerHTML = info;
+          tooltip.style.left = (e.clientX + 15) + 'px';
+          tooltip.style.top = (e.clientY + 15) + 'px';
+          tooltip.classList.add('visible');
+        render();
+        } else {
+          tooltip.classList.remove('visible');
+          render();
+        }
+      }
+    });
+    
+    canvas.addEventListener('mouseup', () => { isDragging = false; });
+    canvas.addEventListener('mouseleave', () => { isDragging = false; hoveredNode = null; });
+    
+    canvas.addEventListener('wheel', (e) => {
+      e.preventDefault();
+      const scale = e.deltaY > 0 ? 0.9 : 1.1;
+      const mx = e.clientX, my = e.clientY;
+      transform.x = mx - (mx - transform.x) * scale;
+      transform.y = my - (my - transform.y) * scale;
+      transform.k *= scale;
+      transform.k = Math.max(0.1, Math.min(5, transform.k));
+      render();
+    });
+    
+    canvas.addEventListener('click', (e) => {
+      const node = getNodeAtPosition(e.clientX, e.clientY);
+      if (node && node.url) window.open(node.url, '_blank');
+    });
+    
+    // Busca
+    document.getElementById('search').addEventListener('input', (e) => {
+      searchTerm = e.target.value;
+      render();
+    });
+    
+    // Controles
+    function resetView() {
+      transform = { x: 0, y: 0, k: 1 };
+      render();
+    }
+    
+    // Iniciar
+    loadData();
+  </script>
+</body>
+</html>

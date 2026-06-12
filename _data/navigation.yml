@@ -14,5 +14,7 @@ main:
     url: /misc/
   - title: "MDS Graph"
     url: /mds-graph/
+  - title: "Lab Livre Graph"
+    url: /lab-livre-graph/
   - title: "Sobre"
     url: /about/
