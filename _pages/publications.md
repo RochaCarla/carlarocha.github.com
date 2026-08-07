@@ -172,18 +172,25 @@ author_profile: false
         <div class="venue">ACM Computing Surveys (CSUR) 52 (6), 1-35</div>
       </div>
       <div class="pub-card highlight">
-        <span class="badge">38 citações</span>
+        <span class="badge">36 citações</span>
         <div class="year">2019 • OpenSym</div>
         <div class="title">FLOSS FAQ chatbot project reuse: how to allow nonexperts to develop a chatbot</div>
         <div class="authors">ART de Lacerda, CSR Aguiar</div>
         <div class="venue">Proceedings of the 15th International Symposium on Open Collaboration</div>
       </div>
       <div class="pub-card highlight">
-        <span class="badge">33 citações</span>
+        <span class="badge">34 citações</span>
         <div class="year">2021 • ICSE-SEET</div>
         <div class="title">Qualifying software engineers undergraduates in DevOps</div>
         <div class="authors">I Alves, C Rocha</div>
         <div class="venue">IEEE/ACM 43rd International Conference on Software Engineering</div>
+      </div>
+      <div class="pub-card highlight">
+        <span class="badge">30 citações</span>
+        <div class="year">2024 • Journal of Systems and Software</div>
+        <div class="title">Harmonizing DevOps taxonomies—A grounded theory study</div>
+        <div class="authors">J Díaz, J Pérez, I Alves, F Kon, L Leite, P Meirelles, C Rocha</div>
+        <div class="venue">Journal of Systems and Software 208, 111908</div>
       </div>
     </div>
   </div></div>
@@ -195,8 +202,15 @@ author_profile: false
     <h2 class="section-title">Lista Completa de Publicações</h2>
     
     <div class="year-group">
-      <div class="year-title"><h3>2026</h3><span class="count">1</span></div>
+      <div class="year-title"><h3>2026</h3><span class="count">2</span></div>
       <div class="pub-grid">
+        <div class="pub-card">
+          <div class="year">SEMISH '26 (Seminário Integrado de Software e Hardware, CSBC)</div>
+          <div class="title">Reducing Computational Waste in Configuration Management Through a Lazy Loading and Delta Driven Approach</div>
+          <div class="authors">CR Oliveira, AA Melo, C Rocha, I Alves</div>
+          <div class="venue">Seminário Integrado de Software e Hardware (SEMISH), 590-601</div>
+          <span class="citations">Novo</span>
+        </div>
         <div class="pub-card">
           <div class="year">WSESE '26 (IEEE/ACM, co-localizado com o ICSE)</div>
           <div class="title"><a href="https://doi.org/10.1145/3786149.3788307" target="_blank">Operationalizing Software Engineering Theories for Practical Validation</a></div>
@@ -245,7 +259,7 @@ author_profile: false
           <div class="year">Journal of Systems and Software</div>
           <div class="title">Harmonizing DevOps taxonomies—A grounded theory study</div>
           <div class="authors">J Díaz, J Pérez, I Alves, F Kon, L Leite, P Meirelles, C Rocha</div>
-          <span class="citations">27 citações</span>
+          <span class="citations">30 citações</span>
         </div>
       </div>
     </div>
@@ -257,7 +271,7 @@ author_profile: false
           <div class="year">IEEE Transactions on Engineering Management</div>
           <div class="title">Practices for managing machine learning products: A multivocal literature review</div>
           <div class="authors">I Alves, LAF Leite, P Meirelles, F Kon, CSR Aguiar</div>
-          <span class="citations">27 citações</span>
+          <span class="citations">28 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">IEEE Transactions on Engineering Management</div>
@@ -272,16 +286,16 @@ author_profile: false
           <span class="citations">2 citações</span>
         </div>
         <div class="pub-card">
-          <div class="year">Conference Paper</div>
+          <div class="year">TechRxiv preprint</div>
           <div class="title">Trans Perspective in Software Engineering</div>
-          <div class="authors">M Joranhezon, FM Fleury, C Rocha</div>
-          <span class="citations">2 citações</span>
+          <div class="authors">C Rocha, M Joranhezon, FM Fleury</div>
+          <span class="citations">Preprint</span>
         </div>
         <div class="pub-card">
           <div class="year">arXiv preprint</div>
-          <div class="title">Harmonizing DevOps Taxonomies—Theory Operationalization and Testing</div>
+          <div class="title"><a href="https://arxiv.org/abs/2302.00033" target="_blank">Harmonizing DevOps Taxonomies—Theory Operationalization and Testing</a></div>
           <div class="authors">I Alves, J Pérez, J Díaz, D López-Fernández, M Pais, F Kon, C Rocha</div>
-          <span class="citations">2 citações</span>
+          <span class="citations">1 citação</span>
         </div>
       </div>
     </div>
@@ -293,7 +307,7 @@ author_profile: false
           <div class="year">ICSE-SEET</div>
           <div class="title">Qualifying software engineers undergraduates in DevOps—challenges of introducing technical and non-technical concepts</div>
           <div class="authors">I Alves, C Rocha</div>
-          <span class="citations">33 citações</span>
+          <span class="citations">34 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">WBMA (Brazilian Workshop on Agile Methods)</div>
@@ -311,7 +325,7 @@ author_profile: false
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2019</h3><span class="count">3</span></div>
+      <div class="year-title"><h3>2019</h3><span class="count">4</span></div>
       <div class="pub-grid">
         <div class="pub-card">
           <div class="year">ACM Computing Surveys</div>
@@ -323,13 +337,20 @@ author_profile: false
           <div class="year">OpenSym</div>
           <div class="title">FLOSS FAQ chatbot project reuse: how to allow nonexperts to develop a chatbot</div>
           <div class="authors">ART de Lacerda, CSR Aguiar</div>
-          <span class="citations">38 citações</span>
+          <span class="citations">36 citações</span>
         </div>
         <div class="pub-card">
           <div class="year">ICCSA</div>
           <div class="title">A students' perspective of native and cross-platform approaches for mobile application development</div>
           <div class="authors">P Meirelles, CSR Aguiar, F Assis, R Siqueira, A Goldman</div>
-          <span class="citations">23 citações</span>
+          <span class="citations">25 citações</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">Springer Nature (livro / editoria)</div>
+          <div class="title">Agile Methods: 10th Brazilian Workshop, WBMA 2019, Belo Horizonte, Brazil, September 11, 2019, Revised Selected Papers</div>
+          <div class="authors">P Meirelles, MA Nelson, C Rocha (eds.)</div>
+          <div class="venue">Communications in Computer and Information Science, Springer Nature</div>
+          <span class="citations">Livro</span>
         </div>
       </div>
     </div>
@@ -347,7 +368,7 @@ author_profile: false
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2014-2015</h3><span class="count">2</span></div>
+      <div class="year-title"><h3>2014-2015</h3><span class="count">3</span></div>
       <div class="pub-grid">
         <div class="pub-card">
           <div class="year">SPIE 2015</div>
@@ -361,29 +382,51 @@ author_profile: false
           <div class="authors">D Domingues, CJ Miosso, SF Rodrigues, CSR Aguiar, TF Lucena, M Miranda, AF Rocha, R Raskar</div>
           <span class="citations">20 citações</span>
         </div>
+        <div class="pub-card">
+          <div class="year">Int. Journal of Computer, Information Science and Engineering</div>
+          <div class="title">Contextual Sentiment Analysis with Untrained Annotators</div>
+          <div class="authors">LA Silva, CR Aguiar</div>
+          <div class="venue">IJCISE 8 (3)</div>
+          <span class="citations">1 citação</span>
+        </div>
       </div>
     </div>
 
     <div class="year-group">
-      <div class="year-title"><h3>2007</h3><span class="count">3</span></div>
+      <div class="year-title"><h3>2005-2009</h3><span class="count">5</span></div>
       <div class="pub-grid">
         <div class="pub-card">
-          <div class="year">SBAI</div>
+          <div class="year">IEEE/RSJ IROS 2009</div>
+          <div class="title">Pairwise region-based scan alignment</div>
+          <div class="authors">CSR Aguiar, S Druon, A Crosnier</div>
+          <div class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems</div>
+          <span class="citations">1 citação</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">SBAI 2007</div>
           <div class="title">Planejamento de trajetória para o robô omni utilizando o algoritmo mapa de rotas probabilístico</div>
           <div class="authors">BV Adôrno, CSR Aguiar, GA Borges</div>
           <span class="citations">9 citações</span>
         </div>
         <div class="pub-card">
-          <div class="year">IEEE/RSJ IROS</div>
+          <div class="year">IEEE/RSJ IROS 2007</div>
           <div class="title">3D datasets segmentation based on local attribute variation</div>
           <div class="authors">CSR Aguiar, S Druon, A Crosnier</div>
           <span class="citations">6 citações</span>
         </div>
         <div class="pub-card">
-          <div class="year">CGIV</div>
+          <div class="year">CGIV 2007</div>
           <div class="title">Hierarchical segmentation for unstructured and unfiltered range images</div>
           <div class="authors">CSR Aguiar, S Druon, A Crosnier</div>
+          <div class="venue">Computer Graphics, Imaging and Visualisation (CGIV 2007), 261-267</div>
           <span class="citations">2 citações</span>
+        </div>
+        <div class="pub-card">
+          <div class="year">SBAI 2005</div>
+          <div class="title">Estimação de parâmetros geométricos de um robô móvel omnidirecional</div>
+          <div class="authors">CSR Aguiar, FMGSA Oliveira, GA Borges</div>
+          <div class="venue">VII Simpósio Brasileiro de Automação Inteligente / II IEEE Latin-American Robotics Symposium</div>
+          <span class="citations">4 citações</span>
         </div>
       </div>
     </div>

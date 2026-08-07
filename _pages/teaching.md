@@ -224,8 +224,17 @@ author_profile: false
     <div class="semester-grid">
       <div class="semester-card current">
         <div class="semester-header">
-          <h3>2025.2</h3>
+          <h3>2026.2</h3>
           <span class="semester-badge">Atual</span>
+        </div>
+        <ul class="course-list">
+          <li class="course-item"><a href="https://mds.lappis.rocks/" target="_blank">Métodos de Desenvolvimento de Software (MDS)</a></li>
+          <li class="course-item"><a href="https://unb-bd2.github.io/PlanoEnsino/" target="_blank">Banco de Dados 2 (BD2)</a></li>
+        </ul>
+      </div>
+      <div class="semester-card">
+        <div class="semester-header">
+          <h3>2025.2</h3>
         </div>
         <ul class="course-list">
           <li class="course-item"><a href="/teaching/mds">Métodos de Desenvolvimento de Software (MDS)</a></li>
