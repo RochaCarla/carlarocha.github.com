@@ -1,33 +1,4 @@
-{% assign teaser = post.header.teaser | default: site.teaser %}
-
-{% assign title = post.title | markdownify %}
-{% if post.id %}
-  {% assign title = title | remove: "<p>" | remove: "</p>" %}
-{% endif %}
-
-<!-- Estilos dos cards em /assets/css/design-system.css (.responsive-project-card) -->
-<div class="{{ include.type | default: 'list' }}__item">
-  <article class="archive__item responsive-project-card" itemscope itemtype="https://schema.org/CreativeWork">
-    <div class="project-thumbnail">
-      <img src="{{ post.figure | prepend: site.baseurl }}" alt="{{ post.title | strip_html }}">
-    </div>
-    <div class="project-content">
-      <h2 class="archive__item-title project-title" itemprop="headline">
-        {% if post.link %}
-          <a href="{{ post.link }}" aria-label="{{ title | strip_html }}">{{ title }}</a>
-          <a href="{{ post.url | relative_url }}" rel="permalink" aria-label="Permanent link to {{ title | strip_html }}"><i class="fas fa-link" aria-hidden="true"></i><span class="sr-only">Permalink</span></a>
-        {% else %}
-          <a href="{{ post.url | relative_url }}" rel="permalink" aria-label="{{ title | strip_html }}">{{ title }}</a>
-        {% endif %}
-      </h2>
-      {% if post.read_time %}
-        <p class="page__meta project-meta"><i class="far fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
-      {% endif %}
-      {% if post.resume %}
-        <p class="archive__item-excerpt project-excerpt" itemprop="description">{{ post.resume | markdownify | strip_html | truncate: 500, "" }}</p>
-      {% elsif post.excerpt %}
-        <p class="archive__item-excerpt project-excerpt" itemprop="description">{{ post.excerpt | markdownify | strip_html | truncate: 400, "" }}</p>
-      {% endif %}
-    </div>
-  </article>
-</div>
+{%- assign title = post.title | default: post.name | markdownify | strip_html | strip -%}
+{%- if title != "" -%}
+<p class="doc__item"><a href="{{ post.url | relative_url }}">{{ title }}</a></p>
+{%- endif -%}

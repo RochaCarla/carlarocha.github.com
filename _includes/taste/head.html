@@ -1,0 +1,57 @@
+{%- comment -%}
+  Head do sistema tasteskill (references/system.md, Head). Tipo de página: service, site-kind other.
+  Deal: hero photo · nav-centre · close-photo · footer-dark · rhythm surface-pairs · buttons solid · mark ring
+  Paleta: as cores da marca UnB (start.mjs brand) · tipografia: schibsted (Schibsted Grotesk).
+{%- endcomment -%}
+{%- if page.url == "/" -%}
+  {%- assign t_title = "Carla Rocha: engenharia de software na UnB" -%}
+{%- else -%}
+  {%- assign t_title = page.title | default: site.title | strip_html | append: " · Carla Rocha" -%}
+{%- endif -%}
+{%- assign t_desc = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ t_title }}</title>
+<meta name="description" content="{{ t_desc | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ t_title | escape }}">
+<meta property="og:description" content="{{ t_desc | escape }}">
+<meta property="og:image" content="https://carlarocha.org/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<meta name="theme-color" content="#fbf9f8">
+<link rel="canonical" href="https://carlarocha.org{{ page.url | replace: 'index.html', '' }}">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/system.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/ui/cards.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/motion/motion.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/layout/layout.css' | relative_url }}">
+<!-- start.mjs brand --page service --bg #fbf9f8 --ink #1b1c1c --accent #004d2d --surface #f5f3f3 --muted #5c665e --type schibsted --radius soft -->
+<style>
+:root {
+  --p-bg: #fbf9f8; --p-surface: #f5f3f3; --p-ink: #1b1c1c; --p-muted: #5c665e;
+  --p-accent: #004d2d; --p-accent-ink: #fbf9f8; --p-action: #004d2d; --p-action-ink: #fbf9f8;
+  --p-inv-bg: #1b1c1c; --p-inv-surface: #282929; --p-inv-ink: #fbf9f8; --p-inv-muted: #9d9d9c;
+  --p-inv-accent: #fbf9f8; --p-inv-accent-ink: #1b1c1c; --p-inv-action: #fbf9f8; --p-inv-action-ink: #1b1c1c;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="{{ '/assets/css/design-system.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+{%- if page.moment %}
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="{{ '/assets/moments/moments.js' | relative_url }}">
+<link rel="modulepreload" href="{{ '/assets/moments/lib.js' | relative_url }}">
+<link rel="modulepreload" href="{{ '/assets/moments/' | append: page.moment | append: '/moment.js' | relative_url }}">
+{%- endif %}
+{%- if page.head_extra %}{{ page.head_extra }}{% endif %}

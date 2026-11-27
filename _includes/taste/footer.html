@@ -1,0 +1,54 @@
+{%- comment -%}
+  FOOTER.CLOSING (layout-v4.md): o close e o rodapé numa última tela. Close dealt: close-photo; rodapé dealt: footer-dark.
+  A ação principal repete palavra por palavra: "Enviar um e-mail".
+{%- endcomment -%}
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">Converse sobre pesquisa ou orientação</h2>
+          <p class="t-lead">Diga o tema e o nível: iniciação científica, mestrado, doutorado ou parceria.</p>
+        </div>
+        <a class="btn btn--primary" href="mailto:caguiar@unb.br">Enviar um e-mail<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="{{ '/assets/img/photo-f71012329.webp' | relative_url }}" srcset="{{ '/assets/img/photo-f71012329-680.webp' | relative_url }} 680w, {{ '/assets/img/photo-f71012329.webp' | relative_url }} 1280w" sizes="(max-width: 639px) 680px, 1280px" width="1280" height="853" alt="O prédio da Faculdade de Ciências e Tecnologias em Engenharia, no campus Gama da UnB" loading="lazy" decoding="async" data-source="stand-in" data-subject="campus Gama da UnB"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="{{ '/' | relative_url }}"><span class="mark" data-mark="ring" aria-hidden="true"></span>Carla Rocha</a>
+          <p class="footer__lede">Engenharia de software na UnB.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Pesquisa</h3><ul>
+          <li><a href="{{ '/projects/' | relative_url }}">Projetos</a></li>
+          <li><a href="{{ '/lab-livre-graph/' | relative_url }}">Lab Livre Graph</a></li>
+          <li><a href="{{ '/where-to-submit/' | relative_url }}">Onde submeter</a></li>
+        </ul></div>
+        <div class="span-2 footer__col"><h3>Publicações</h3><ul>
+          <li><a href="{{ '/publications/' | relative_url }}">Artigos e livros</a></li>
+          <li><a href="https://scholar.google.com/citations?user=_y8XHnAAAAAJ&amp;hl=pt-BR">Google Scholar</a></li>
+          <li><a href="https://www.linkedin.com/in/carla-rocha-a4287a19/">LinkedIn</a></li>
+        </ul></div>
+        <div class="span-2 footer__col"><h3>Aulas</h3><ul>
+          <li><a href="{{ '/teaching/' | relative_url }}">Disciplinas</a></li>
+          <li><a href="{{ '/reading/' | relative_url }}">Leituras</a></li>
+          <li><a href="{{ '/mds-graph/' | relative_url }}">MDS Graph</a></li>
+        </ul></div>
+        <div class="span-2 footer__col"><h3>Sobre</h3><ul>
+          <li><a href="{{ '/about/' | relative_url }}">Biografia</a></li>
+          <li><a href="{{ '/students/' | relative_url }}">Orientação</a></li>
+          <li><a href="{{ '/misc/' | relative_url }}">Participação</a></li>
+        </ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; {{ site.time | date: '%Y' }} Carla Rocha</span>
+        <div class="socials">
+          <a href="https://github.com/RochaCarla" aria-label="GitHub"><span class="icon-mono" style="-webkit-mask-image: url({{ '/assets/icons/github.svg' | relative_url }}); mask-image: url({{ '/assets/icons/github.svg' | relative_url }})"></span></a>
+          <a href="https://scholar.google.com/citations?user=_y8XHnAAAAAJ&amp;hl=pt-BR" aria-label="Google Scholar"><span class="icon-mono" style="-webkit-mask-image: url({{ '/assets/icons/googlescholar.svg' | relative_url }}); mask-image: url({{ '/assets/icons/googlescholar.svg' | relative_url }})"></span></a>
+        </div>
+        <a class="credits" href="{{ '/creditos/' | relative_url }}">Fotografias do campus: Universidade de Brasília, CC BY 2.0</a>
+      </div>
+    </div>
+  </div>
+</footer>

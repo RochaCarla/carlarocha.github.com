@@ -13,3 +13,7 @@ Thumbs.db
 
 # Node
 node_modules/
+
+# tasteskill (histórico dos sorteios e perfis do checker)
+.taste-skill/
+shots/

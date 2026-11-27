@@ -1,7 +1,7 @@
 ---
 layout: single
 author_profile: true
-title: Disciplina: Arquitetura de Software
+title: "Disciplina: Arquitetura de Software"
 permalink: /teaching/planoEnsinoarquitetura
 ---
 

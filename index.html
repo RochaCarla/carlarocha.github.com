@@ -1,0 +1,124 @@
+---
+layout: homepage
+title: false
+permalink: /
+body_class: page-home
+moment: pinned-chapters
+description: "Professora de Engenharia de Software na UnB e coordenadora do Lab Livre: DevOps, MLOps, dados e software livre com órgãos públicos."
+---
+{%- comment -%}
+  PLANO (tasteskill 2.5)
+  1  kind: service (pessoas contratam/procuram a pesquisadora: orientação, parcerias); page-type service, site-kind other
+  2  deal: hero photo · nav-centre · close-photo · footer-dark (footer-visit sorteado de novo: não há horário nem porta
+     para visitar) · rhythm surface-pairs · buttons solid · mark ring · paleta: as cores da UnB (verde #004d2d sobre
+     off-white quente, via start.mjs brand: são as cores da própria instituição) · pairing schibsted · moment pinned-chapters
+  hero        (1)  quem é e o que pesquisa; foto: equipe do Lab Livre (cliente)               · hero entra no load
+  #pesquisa   (1)  sete linhas de pesquisa (services-list); foto: equipe no LAPPIS (cliente)  · uso (2 telas abaixo de 380px)
+  #como       (2)  como um projeto vai do problema à produção; pinned-chapters               · o momento: três passos em uma tela
+  #publicacoes(1)  artigos e livros (surface); capas dos dois livros (cliente)                · objeto
+  #sobre      (1)  biografia curta e as três disciplinas; retrato (cliente)                   · pessoa (2 telas no celular)
+                   (a antiga seção #ensino entrou aqui: a cliente pediu para tirar a foto da sala de aula)
+  closing     (1)  close-photo + footer-dark; foto: prédio da FCTE (stand-in)
+{%- endcomment -%}
+
+<section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+  <img class="hero__bg" src="{{ '/images/web/lab-2186.jpg' | relative_url }}" srcset="{{ '/images/web/lab-800.jpg' | relative_url }} 800w, {{ '/images/web/lab-2186.jpg' | relative_url }} 2186w" sizes="(max-width: 639px) 800px, 2186px" width="2186" height="1164" alt="A equipe do Lab Livre reunida em frente ao laboratório, no campus Gama da UnB" style="--ly-pos: 60% 45%; --ly-pos-phone: 55% 50%" fetchpriority="high" data-source="client" data-subject="equipe do Lab Livre">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__text">
+      <h1 id="hero-h">Engenharia de software na UnB</h1>
+      <p class="hero__lead">Sou professora e coordeno o Lab Livre. Pesquiso DevOps, MLOps e dados há mais de 10 anos.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="mailto:caguiar@unb.br">Enviar um e-mail<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="{{ '/publications/' | relative_url }}">Ver publicações</a></div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="pesquisa" aria-labelledby="pesquisa-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pesquisa-h">Linhas de pesquisa</h2>
+    </div>
+    <div class="grid grid--top fill">
+      <div class="span-5">
+        <ul class="rows">
+          <li><span class="rows__name">DevOps</span><p>Times, práticas e entrega contínua</p></li>
+          <li><span class="rows__name">MLOps</span><p>Modelos de aprendizado de máquina em uso</p></li>
+          <li><span class="rows__name">Engenharia de dados</span><p>Pipelines, qualidade e governança de dados</p></li>
+          <li><span class="rows__name">Aprendizado por experiência</span><p>Ensino de engenharia com problemas reais</p></li>
+          <li><span class="rows__name">Co-desenvolvimento</span><p>Software feito com quem vai usar</p></li>
+          <li><span class="rows__name">Ecossistemas de software livre</span><p>Comunidades, sustentabilidade e impacto</p></li>
+          <li><span class="rows__name">Participação digital</span><p>Plataformas para a participação cidadã</p></li>
+        </ul>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="{{ '/images/web/brisas-1280.jpg' | relative_url }}" srcset="{{ '/images/web/brisas-750.jpg' | relative_url }} 750w, {{ '/images/web/brisas-1280.jpg' | relative_url }} 1280w" sizes="(max-width: 639px) 750px, 1280px" width="1280" height="960" alt="Estudantes e equipe do LAPPIS reunidos no laboratório, diante de um mural colorido" loading="lazy" decoding="async" data-source="client" data-subject="equipe no laboratório">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- pinned-chapters (references/moments.md): o host é a seção, duas telas (--h: 2); três passos, cada um com um título,
+     duas linhas e uma imagem; moment.js segura a seção enquanto os passos abrem um por vez -->
+<section class="section" id="como" style="--h: 2; --hm: 2" data-moment="pinned-chapters" aria-labelledby="como-h">
+  <div class="wrap mo-pc__grid">
+    <div class="mo-pc__text">
+      <h2 id="como-h">Como um projeto do Lab Livre chega à produção</h2>
+      <ol class="mo-pc__steps">
+        <li class="mo-pc__step">
+          <h3>Um problema público vira pesquisa</h3>
+          <p>O lab trabalha com ministérios e universidades em problemas que já existem, como a participação social no Brasil Participativo.</p>
+          <figure class="mo-pc__visual"><img src="{{ '/images/web/bp-parceria.jpg' | relative_url }}" alt="A equipe do Brasil Participativo com parceiros do governo federal" width="694" height="530"></figure>
+        </li>
+        <li class="mo-pc__step">
+          <h3>Estudantes escrevem o software</h3>
+          <p>Graduandos, mestrandos e doutorandos escrevem o código, testam com quem vai usar e transformam o trabalho em pesquisa.</p>
+          <figure class="mo-pc__visual"><img src="{{ '/assets/img/photo-f71009214.webp' | relative_url }}" srcset="{{ '/assets/img/photo-f71009214-500.webp' | relative_url }} 500w, {{ '/assets/img/photo-f71009214.webp' | relative_url }} 1280w" sizes="(max-width: 639px) 500px, 1280px" alt="Estudantes programando em um laboratório de engenharia de software do campus Gama" width="1280" height="853" data-source="stand-in" data-subject="laboratório de engenharia de software"></figure>
+        </li>
+        <li class="mo-pc__step">
+          <h3>O software entra em uso</h3>
+          <p>A plataforma Universidades Sustentáveis, feita com o MEC, recomenda ajustes nos contratos de energia das universidades federais.</p>
+          <figure class="mo-pc__visual"><img src="{{ '/images/web/mec-energia-1600.jpg' | relative_url }}" srcset="{{ '/images/web/mec-energia-700.jpg' | relative_url }} 700w, {{ '/images/web/mec-energia-1600.jpg' | relative_url }} 1600w" sizes="(max-width: 639px) 700px, 1600px" alt="Painel da plataforma Universidades Sustentáveis com os campi da UnB e a situação de cada contrato" width="1600" height="744"></figure>
+        </li>
+      </ol>
+    </div>
+    <div class="mo-pc__visuals frame"></div>
+  </div>
+</section>
+
+<section class="section ground-surface" id="publicacoes" aria-labelledby="publicacoes-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="publicacoes-h">Publicações sobre DevOps e software livre</h2>
+    </div>
+    <div class="frame frame--photo fill">
+      <img class="frame__img" src="{{ '/images/web/livros-wide.jpg' | relative_url }}" srcset="{{ '/images/web/livros-wide-750.jpg' | relative_url }} 750w, {{ '/images/web/livros-wide.jpg' | relative_url }} 2400w" sizes="(max-width: 639px) 750px, 2400px" width="2400" height="900" alt="As capas dos livros GovHub e Dinheiro Público, Código Público" loading="lazy" decoding="async" data-source="client" data-subject="capas dos dois livros">
+    </div>
+    <div class="grid">
+      <div class="span-4"><a class="rows__name" href="https://dl.acm.org/doi/abs/10.1145/3359981">A Survey of DevOps Concepts and Challenges</a><p class="t-small muted">ACM Computing Surveys, 2019 · 900 citações</p></div>
+      <div class="span-4"><a class="rows__name" href="https://gov-hub.io/govhub/ebook-viewer/">GovHub: um guia prático para dados públicos</a><p class="t-small muted">Livro, Lab Livre e IPEA, 2025</p></div>
+      <div class="span-4"><a class="rows__name" href="https://download.fsfe.org/campaigns/pmpc/PMPC-Modernising-with-Free-Software.pt_br.pdf">Dinheiro Público, Código Público</a><p class="t-small muted">Livro, FSFE, 2023 · <a class="link" href="{{ '/publications/' | relative_url }}">todas as publicações</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sobre" aria-labelledby="sobre-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="sobre-h">Professora e coordenadora do Lab Livre</h2>
+    </div>
+    <div class="grid grid--top fill">
+      <div class="span-5 stack-4">
+        <p>Dou aulas de Engenharia de Software no campus Gama da UnB e coordeno o Lab Livre.</p>
+        <p>Sou doutora em Ciência da Computação pela Universidade de Montpellier (2009) e oriento iniciação científica, mestrado e doutorado.</p>
+        <ul class="rows">
+          <li><a class="rows__name" href="https://mds.lappis.rocks/">Métodos de Desenvolvimento de Software</a><p>Métodos ágeis e gestão de projetos</p></li>
+          <li><a class="rows__name" href="https://github.com/FGA-GCES">Gerência de Configuração e Evolução de Software</a><p>Versionamento e integração contínua</p></li>
+          <li><a class="rows__name" href="https://unb-sistemas-de-machine-learning.github.io/Disciplina/">Sistemas de Machine Learning</a><p>Implantação e monitoramento</p></li>
+        </ul>
+        <p><a class="link" href="{{ '/about/' | relative_url }}">Ler a biografia</a> · <a class="link" href="{{ '/teaching/' | relative_url }}">Ver todas as disciplinas</a></p>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="{{ '/images/web/carla-880.jpg' | relative_url }}" srcset="{{ '/images/web/carla-700.jpg' | relative_url }} 700w, {{ '/images/web/carla-880.jpg' | relative_url }} 880w" sizes="(max-width: 639px) 700px, 880px" width="880" height="880" alt="Retrato de Carla Rocha" loading="lazy" decoding="async" style="object-position: 50% 30%" data-source="client" data-subject="retrato">
+      </div>
+    </div>
+  </div>
+</section>

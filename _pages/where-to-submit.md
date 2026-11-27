@@ -2,6 +2,9 @@
 layout: single
 author_profile: true
 title: Where to submit?
+content_lang: en
+read_label: Read the list
+description: "Journals and conferences where students can submit early software engineering research."
 permalink: /where-to-submit/
 ---
 

@@ -1,0 +1,83 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f71009214.webp",
+   "files": [
+    "photo-f71009214-500.webp",
+    "photo-f71009214-960.webp",
+    "photo-f71009214.webp"
+   ],
+   "id": "f71009214",
+   "alt": "Inauguração laboratórios Engenharia de Software na UnB Gama (9017245004)",
+   "by": "Universidade de Brasília from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_laborat%C3%B3rios_Engenharia_de_Software_na_UnB_Gama_(9017245004).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f71011064.webp",
+   "files": [
+    "photo-f71011064-500.webp",
+    "photo-f71011064-960.webp",
+    "photo-f71011064.webp"
+   ],
+   "id": "f71011064",
+   "alt": "Retrospectiva UnB - 1º dia de aula no novo Campus Gama (6602258529)",
+   "by": "Universidade de Brasília from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Retrospectiva_UnB_-_1%C2%BA_dia_de_aula_no_novo_Campus_Gama_(6602258529).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f71012329.webp",
+   "files": [
+    "photo-f71012329-500.webp",
+    "photo-f71012329-960.webp",
+    "photo-f71012329.webp"
+   ],
+   "id": "f71012329",
+   "alt": "UNB Gama (32345101156)",
+   "by": "Universidade de Brasília from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:UNB_Gama_(32345101156).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f71012647-1280.webp",
+   "files": [
+    "photo-f71012647-500.webp",
+    "photo-f71012647-960.webp",
+    "photo-f71012647-1280.webp",
+    "photo-f71012647-780x975.webp"
+   ],
+   "id": "f71012647",
+   "alt": "Biblioteca Central da UnB (27320883858)",
+   "by": "Universidade de Brasília from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_Central_da_UnB_(27320883858).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f71004723.webp",
+   "files": [
+    "photo-f71004723-500.webp",
+    "photo-f71004723-960.webp",
+    "photo-f71004723-1280.webp",
+    "photo-f71004723.webp",
+    "photo-f71004723-780x975.webp"
+   ],
+   "id": "f71004723",
+   "alt": "FGA (31921525056)",
+   "by": "Universidade de Brasília from Brasília, Brasil",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FGA_(31921525056).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

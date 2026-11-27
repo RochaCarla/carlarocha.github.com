@@ -1,0 +1,67 @@
+---
+layout: homepage
+title: Projetos
+permalink: /projects/
+author_profile: false
+description: "Projetos de pesquisa aplicada coordenados por Carla Rocha no Lab Livre da UnB: participação digital, dados públicos, DevOps, MLOps e software livre."
+---
+<section class="hero hero--split" data-enter aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero-text grid hero-split">
+      <div class="hero-copy span-6">
+        <h1 id="hero-h">Projetos de pesquisa do Lab Livre</h1>
+        <p class="t-lead">Pesquisa aplicada em engenharia de dados, participação digital, DevOps, MLOps e software livre, com órgãos públicos e empresas.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:caguiar@unb.br">Enviar um e-mail<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#projetos">Ver os projetos</a></div>
+      <dl class="hero-facts">
+        <div><dt>Grupo CNPq</dt><dd>Líder desde 2024</dd></div>
+        <div><dt>Orientações</dt><dd>Mais de 70</dd></div>
+        <div><dt>GSoC</dt><dd>2024</dd></div>
+      </dl>
+      </div>
+      <div class="hero-visual frame frame--photo span-6 start-7">
+        <img class="frame__img" src="{{ '/images/web/lab-2186.jpg' | relative_url }}" alt="A equipe do Lab Livre reunida em frente ao laboratório, no campus Gama da UnB" fetchpriority="high" style="object-position: 30% 50%" data-source="client" data-subject="equipe do Lab Livre">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="grupos" aria-labelledby="grupos-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="grupos-h">Grupos de pesquisa no CNPq</h2>
+    </div>
+    <div class="grid grid--top fill">
+      <div class="span-6 stack-4">
+        <p>Participo de projetos com grupos de pesquisa e com departamentos de P&amp;D de empresas. Coordeno o <a class="link" href="https://lablivre.unb.br/">Lab Livre (LAPPIS)</a>, onde lidero pesquisa aplicada com agências do governo e empresas privadas, e já supervisionei mais de 70 estudantes.</p>
+        <ul class="rows">
+          <li><a class="rows__name" href="http://dgp.cnpq.br/dgp/espelhogrupo/831645">Sistemas de Software e Aprendizado de Máquina, Engenharia de Dados e Ecossistemas de Software Livre</a><p class="t-small muted">UnB, desde 2024 · líder do grupo</p></li>
+          <li><a class="rows__name" href="http://dgp.cnpq.br/dgp/espelhogrupo/633486">Sistemas de Software, Ciência e Engenharia de Dados e Computação de Alto Desempenho</a><p class="t-small muted">IME-USP, desde 1992 · pesquisadora; liderado por Alfredo Goldman e Fabio Kon</p></li>
+        </ul>
+        <p>Em 2024 o LAPPIS foi selecionado para o <a class="link" href="https://summerofcode.withgoogle.com/archive/2024/organizations/lappis">Google Summer of Code</a>. Mais detalhes no <a class="link" href="http://lattes.cnpq.br/2831991076751452">Lattes</a>.</p>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="{{ '/images/web/bp-parceria.jpg' | relative_url }}" width="694" height="530" alt="A equipe do Brasil Participativo com parceiros do governo federal" loading="lazy" decoding="async" data-source="client" data-subject="equipe de pesquisa">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section doc ground-surface" id="projetos" aria-labelledby="projetos-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="projetos-h">Projetos ativos e passados</h2>
+      <p>A maior parte é software livre, desenvolvido com estudantes e parceiros.</p>
+    </div>
+    <div class="grid">
+{%- for post in site.posts %}
+      <article class="card span-4">
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | markdownify | strip_html | strip }}</a></h3>
+        <p>{{ post.resume | default: post.excerpt | markdownify | strip_html | truncate: 150 }}</p>
+        {%- if post.figure %}
+        <div class="panel panel--top panel--wide"><img class="frame__img" src="{{ post.figure | relative_url }}" alt="" loading="lazy" decoding="async"></div>
+        {%- endif %}
+      </article>
+{%- endfor %}
+    </div>
+  </div>
+</section>

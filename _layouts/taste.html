@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- tasteskill 2.5 · tipo: service (site-kind other) · deal: hero photo, nav-centre, close-photo, footer-dark,
+     rhythm surface-pairs, buttons solid, mark ring · paleta: marca UnB (verde #004d2d sobre #fbf9f8) ·
+     tipografia: schibsted · momento: pinned-chapters (home) -->
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+{% include taste/head.html %}
+</head>
+<body class="{{ page.body_class | default: 'page-doc' }}">
+{% include taste/nav.html %}
+<main id="top">
+{{ content }}
+</main>
+{% include taste/footer.html %}
+<nav class="actionbar" aria-label="Ação rápida">
+  <a class="btn btn--primary" href="mailto:caguiar@unb.br">Enviar um e-mail</a>
+</nav>
+<script type="module" src="{{ '/assets/system.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/motion/motion.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/layout/layout.js' | relative_url }}"></script>
+</body>
+</html>

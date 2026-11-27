@@ -1,77 +1,43 @@
 ---
-layout: default
+layout: taste
 ---
-
-{%- if page.header.overlay_color or page.header.overlay_image or page.header.image -%}
-  {%- include page__hero.html -%}
-{%- elsif page.header.video.id and page.header.video.provider -%}
-  {%- include page__hero_video.html -%}
+{%- comment -%}
+  Página de documento (posts de projeto, planos de ensino, listas): o herói do kit numa tela
+  (hero-split, entra no load) e o texto corrido numa seção .doc, que cresce com o texto.
+{%- endcomment -%}
+{%- if page.figure -%}
+  {%- assign fig = page.figure -%}{%- assign fig_alt = page.figure_alt | default: "" -%}{%- assign fig_fit = "contain" -%}
+{%- elsif page.url contains '/teaching/' -%}
+  {%- assign fig = '/assets/img/photo-f71011064.webp' -%}{%- assign fig_alt = "Uma turma assiste a uma aula em sala do campus Gama da UnB" -%}{%- assign fig_fit = "cover" -%}
+{%- else -%}
+  {%- assign fig = '/assets/img/photo-f71012647-1280.webp' -%}{%- assign fig_alt = "A Biblioteca Central da UnB entre árvores, com estudantes no jardim" -%}{%- assign fig_fit = "cover" -%}
 {%- endif -%}
-
-{%- if page.url != "/" and site.breadcrumbs -%}
-  {%- unless paginator -%}
-    {%- include breadcrumbs.html -%}
-  {%- endunless -%}
-{%- endif -%}
-
-<div id="main" role="main">
-  {% include sidebar.html -%}
-
-  <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
-    {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date_to_xmlschema }}">{% endif %}
-    {% if page.last_modified_at %}<meta itemprop="dateModified" content="{{ page.last_modified_at | date_to_xmlschema }}">{% endif %}
-    {% if page.active_project %}<meta itemprop="active_project" content="{{ page.active_project | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.figure %}<meta itemprop="figure" content="{{ page.figure | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.resume %}<meta itemprop="resume" content="{{ page.resume | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-  
-    <div class="page__inner-wrap">
-      {% unless page.header.overlay_color or page.header.overlay_image %}
-        <header>
-          {% if page.title %}<h1 id="page-title" class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
-          {% if page.read_time %}
-            <p class="page__meta"><i class="far fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
-          {% endif %}
-        </header>
-      {% endunless %}
-
-      <section class="page__content" itemprop="text">
-        {% if page.toc %}
-          <aside class="sidebar__right {% if page.toc_sticky %}sticky{% endif %}">
-            <nav class="toc">
-              <header><h4 class="nav__title"><i class="fas fa-{{ page.toc_icon | default: 'file-alt' }}"></i> {{ page.toc_label | default: site.data.ui-text[site.locale].toc_label | default: "On this page" }}</h4></header>
-              {% include toc.html sanitize=true html=content h_min=1 h_max=6 class="toc__menu" %}
-            </nav>
-          </aside>
-        {% endif %}
-        {{ content }}
-        {% if page.link %}<div><a href="{{ page.link }}" class="btn btn--primary">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
-        
-      </section>
-
-      <footer class="page__meta">
-        {% if site.data.ui-text[site.locale].meta_label %}
-          <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
-        {% endif %}
-        {% include page__taxonomy.html %}
-        {% if page.last_modified_at %}
-          <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Updated:" }}</strong> <time datetime="{{ page.last_modified_at | date: "%Y-%m-%d" }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time></p>
-        {% elsif page.date %}
-          <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Updated:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
-        {% endif %}
-      </footer>
-
-      {% if page.share %}{% include social-share.html %}{% endif %}
-
-      {% include post_pagination.html %}
+{%- assign lead = page.resume | default: page.excerpt | default: page.description | markdownify | strip_html | strip | truncate: 150 -%}
+{%- assign t_len = page.title | strip_html | size -%}
+<section class="hero hero--split{% if t_len > 40 %} hero--long{% endif %}" data-enter aria-labelledby="hero-h"{% if page.content_lang %} lang="{{ page.content_lang }}"{% endif %}>
+  <div class="wrap">
+    <div class="hero-text grid hero-split">
+      <div class="hero-copy span-6">
+        <h1 id="hero-h">{{ page.title | markdownify | strip_html | strip }}</h1>
+        {%- if lead != "" %}
+        <p class="t-lead">{{ lead }}</p>
+        {%- endif %}
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:caguiar@unb.br">Enviar um e-mail<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#texto">{{ page.read_label | default: "Ler o texto" }}</a></div>
+      </div>
+      <div class="hero-visual frame frame--photo span-6 start-7{% if fig_fit == 'contain' %} frame--contain{% endif %}">
+        <img class="frame__img" src="{{ fig | relative_url }}" alt="{{ fig_alt }}" fetchpriority="high"{% if fig_fit == 'cover' %} data-source="stand-in" data-subject="campus da UnB"{% else %} data-source="client" data-subject="imagem do projeto"{% endif %}>
+      </div>
     </div>
+  </div>
+</section>
 
-    {% if jekyll.environment == 'production' and site.comments.provider and page.comments %}
-      {% include comments.html %}
-    {% endif %}
-  </article>
-
-  {% comment %}<!-- only show related on a post page when `related: true` -->{% endcomment %}
-  
-</div>
+<section class="section doc" id="texto" aria-label="Texto"{% if page.content_lang %} lang="{{ page.content_lang }}"{% endif %}>
+  <div class="wrap">
+    {%- if page.date and page.collection == 'posts' %}
+    <p class="doc__meta">{{ page.date | date: "%m/%Y" }}</p>
+    {%- endif %}
+    <div class="doc__body">
+{{ content }}
+    </div>
+  </div>
+</section>
